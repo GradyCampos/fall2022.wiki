@@ -4,7 +4,4 @@
 
        All of these concepts are similar so learning one, which I did learn binary in senior year of high school last year, can make it much easier and quicker to pick up the others like octal and hexadecimal.  Math was always a strong subject for me through high school so doing all this repetitive math is easy because once I add 2 big numbers, if it comes up again I will remember what it was the first time. 
  
-       Unsigned and signed numbers make literally no sense.  I know what they are but how to use them and what they stand for just isn’t wrapping around my brain for me.  If we could get a lesson about them, that would be wonderful for me.  This article, https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87
-***
-, really didn’t help me understand them better.  I am confused about how they work.
-***
+       Unsigned and signed numbers make literally no sense.  I know what they are but how to use them and what they stand for just isn’t wrapping around my brain for me.  If we could get a lesson about them, that would be wonderful for me.  This article, https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87 , really didn’t help me understand them better.  I am confused about how they work.
