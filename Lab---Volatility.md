@@ -1,0 +1,1 @@
+	This was a very clear and understanded lab, the only thing that really did stump me was the very last thing to do was to see all the commands volatility could do, but I didn’t really understand how to use them, so I went back up in the lab, found a command line, and ran it with other commands in the help section until one did work, brute force tactics.
