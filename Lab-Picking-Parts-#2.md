@@ -1,0 +1,1 @@
+This lab didn’t expose me to anything new, it's just reinforcing and redundancy to how to use tools that are available and get to know what is possible for storage and how to understand benchmarking a bit but it was all simple and a good refresher.
